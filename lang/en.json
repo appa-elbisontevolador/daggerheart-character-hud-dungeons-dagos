@@ -1,0 +1,22 @@
+{
+  "DCH": {
+    "title": "Character HUD",
+    "hitPoints": "Hit points",
+    "stress": "Stress",
+    "armor": "Armor",
+    "hope": "Hope",
+    "marked": "Marked",
+    "available": "Available",
+    "edit": "Editable",
+    "read": "Read only",
+    "open": "Open",
+    "collapse": "Collapse",
+    "close": "Close",
+    "plus": "Increase",
+    "minus": "Decrease",
+    "scale": "Scale",
+    "reset": "Reset",
+    "error": "Resource update failed",
+    "followTarget": "Follow target"
+  }
+}

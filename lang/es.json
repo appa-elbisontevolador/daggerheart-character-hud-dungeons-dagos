@@ -1,0 +1,22 @@
+{
+  "DCH": {
+    "title": "HUD de personaje",
+    "hitPoints": "Vida",
+    "stress": "Estrés",
+    "armor": "Armadura",
+    "hope": "Hope",
+    "marked": "Marcados",
+    "available": "Disponible",
+    "edit": "Editable",
+    "read": "Solo lectura",
+    "open": "Abrir",
+    "collapse": "Ocultar",
+    "close": "Cerrar",
+    "plus": "Aumentar",
+    "minus": "Reducir",
+    "scale": "Escala",
+    "reset": "Restablecer",
+    "error": "No se pudo modificar el recurso",
+    "followTarget": "Seguir objetivo"
+  }
+}

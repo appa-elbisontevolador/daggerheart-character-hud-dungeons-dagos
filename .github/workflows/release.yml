@@ -1,0 +1,35 @@
+name: Release Foundry module
+on:
+  push:
+    tags: ['v*']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --check scripts/main.mjs && node --test tests/*.test.mjs
+      - name: Build release
+        env:
+          REPO: ${{ github.repository }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          mkdir dist
+          python - <<'PY'
+          import json, os
+          m=json.load(open('module.json'))
+          tag=os.environ['TAG']; base='https://github.com/'+os.environ['REPO']
+          assert tag=='v'+m['version'], 'Tag must match manifest version'
+          m.update(url=base,manifest=base+'/releases/latest/download/module.json',download=base+'/releases/download/'+tag+'/module.zip')
+          json.dump(m,open('dist/module.json','w'),indent=2)
+          PY
+          cp -r scripts styles lang dist/
+          cd dist && zip -r module.zip module.json scripts styles lang
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release create "${GITHUB_REF_NAME}" dist/module.json dist/module.zip --verify-tag --generate-notes
