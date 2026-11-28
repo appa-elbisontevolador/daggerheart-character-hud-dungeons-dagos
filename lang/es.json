@@ -17,6 +17,12 @@
     "scale": "Escala",
     "reset": "Restablecer",
     "error": "No se pudo modificar el recurso",
-    "followTarget": "Seguir objetivo"
+    "followTarget": "Seguir objetivo",
+    "thresholds": "Umbrales de daño",
+    "minor": "Menor",
+    "major": "Mayor",
+    "severe": "Severo",
+    "thresholdsUnavailable": "Umbrales no disponibles",
+    "applyDamage": "Aplicar daño {severity} (marcar {hp} PV)"
   }
 }
