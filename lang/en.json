@@ -17,6 +17,12 @@
     "scale": "Scale",
     "reset": "Reset",
     "error": "Resource update failed",
-    "followTarget": "Follow target"
+    "followTarget": "Follow target",
+    "thresholds": "Damage Thresholds",
+    "minor": "Minor",
+    "major": "Major",
+    "severe": "Severe",
+    "thresholdsUnavailable": "Thresholds unavailable",
+    "applyDamage": "Apply {severity} damage (mark {hp} HP)"
   }
 }
