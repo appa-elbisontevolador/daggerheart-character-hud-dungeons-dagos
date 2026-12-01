@@ -2,7 +2,7 @@
   "id": "daggerheart-character-hud",
   "title": "Daggerheart Character HUD",
   "description": "Resizable vertical character resource HUD for Daggerheart.",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "compatibility": {
     "minimum": "14",
     "maximum": "14"
